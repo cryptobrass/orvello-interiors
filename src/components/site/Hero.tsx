@@ -1,0 +1,77 @@
+import { ArrowUpRight, ArrowDown } from "lucide-react";
+import heroImg from "@/assets/hero-living.jpg";
+import { Reveal } from "./Reveal";
+
+export function Hero() {
+  return (
+    <section id="home" className="relative p-3 sm:p-4">
+      <div className="relative min-h-[640px] overflow-hidden rounded-[2rem] md:h-[calc(100vh-2rem)] md:rounded-[2.5rem]">
+        <img
+          src={heroImg}
+          alt="Double-height living room with forest green walls, walnut staircase and a linen sofa"
+          width={1920}
+          height={1088}
+          className="absolute inset-0 h-full w-full object-cover animate-slow-zoom"
+        />
+        <div className="absolute inset-0 bg-hero-overlay" />
+
+        <div className="relative z-10 flex h-full min-h-[640px] flex-col items-center justify-center px-6 pb-28 pt-36 text-center text-forest-foreground">
+          <Reveal>
+            <span className="eyebrow inline-flex items-center gap-3 rounded-full glass px-4 py-2 text-forest-foreground/90">
+              <span className="size-1.5 rounded-full bg-bronze" /> Interiors & Architecture
+            </span>
+          </Reveal>
+          <Reveal delay={120}>
+            <h1 className="mt-7 max-w-4xl text-5xl font-bold leading-[1.02] tracking-tight sm:text-6xl md:text-7xl lg:text-[5.5rem]">
+              Redefining the Art of <span className="font-accent font-normal text-sand">Interior</span> Living
+            </h1>
+          </Reveal>
+          <Reveal delay={240}>
+            <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-forest-foreground/85 md:text-lg">
+              Blending contemporary style with classic comfort. We create spaces that inspire, endure,
+              and feel unmistakably yours.
+            </p>
+          </Reveal>
+          <Reveal delay={360}>
+            <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
+              <a
+                href="#projects"
+                className="group inline-flex h-14 items-center gap-4 rounded-full bg-linen pl-7 pr-2 text-base font-semibold text-ink shadow-lift transition-all hover:bg-sand"
+              >
+                Explore More
+                <span className="grid size-10 place-items-center rounded-full bg-ink text-ink-foreground transition-transform duration-500 group-hover:rotate-45">
+                  <ArrowUpRight className="size-5" />
+                </span>
+              </a>
+              <a
+                href="#services"
+                className="inline-flex h-14 items-center rounded-full glass px-7 text-base font-medium text-forest-foreground transition-colors hover:bg-linen/20"
+              >
+                Our Services
+              </a>
+            </div>
+          </Reveal>
+        </div>
+
+        <a
+          href="#about"
+          aria-label="Scroll to About Us"
+          className="absolute bottom-6 left-6 z-10 hidden items-center gap-3 text-sm text-forest-foreground/80 md:flex md:bottom-8 md:left-10"
+        >
+          <span className="grid size-11 place-items-center rounded-full glass">
+            <ArrowDown className="size-4 animate-bounce" />
+          </span>
+          Scroll to discover
+        </a>
+
+        <a
+          href="#contact"
+          className="group absolute bottom-5 right-5 z-10 hidden md:inline-flex items-center gap-4 rounded-full bg-ink px-6 py-4 text-lg font-medium text-ink-foreground shadow-lift transition-colors hover:bg-forest md:bottom-8 md:right-8 md:px-8 md:text-xl"
+        >
+          Contact Us
+          <ArrowUpRight className="size-5 transition-transform duration-500 group-hover:rotate-45" />
+        </a>
+      </div>
+    </section>
+  );
+}
