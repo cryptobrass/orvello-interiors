@@ -13,8 +13,8 @@ const MARQUEE = ["Residential", "Hospitality", "Workspaces", "Bespoke Furniture"
 
 export function About() {
   return (
-    <section id="about" className="relative overflow-hidden py-24 md:py-36">
-      <div className="mx-auto grid max-w-7xl gap-14 px-6 lg:grid-cols-[1fr_1.05fr] lg:gap-20">
+    <section id="about" className="relative overflow-hidden py-16 sm:py-20 md:py-36">
+      <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:gap-14 sm:px-6 lg:grid-cols-[1fr_1.05fr] lg:gap-20">
         <div className="relative">
           <Reveal>
             <div className="overflow-hidden rounded-[2rem] shadow-lift">
@@ -53,7 +53,7 @@ export function About() {
             <p className="eyebrow text-walnut">About Us</p>
           </Reveal>
           <Reveal delay={100}>
-            <h2 className="mt-5 text-4xl font-bold leading-[1.08] tracking-tight md:text-5xl lg:text-6xl">
+            <h2 className="mt-5 text-3xl font-bold leading-[1.08] tracking-tight sm:text-4xl md:text-5xl lg:text-6xl">
               We design rooms that feel <span className="font-accent font-normal text-forest">lived-in</span> from the very first day.
             </h2>
           </Reveal>
@@ -77,7 +77,7 @@ export function About() {
         </div>
       </div>
 
-      <div className="mt-28 overflow-hidden border-y bg-forest-deep py-6 text-forest-foreground md:mt-36">
+      <div className="mt-16 overflow-hidden border-y bg-forest-deep py-4 text-forest-foreground sm:mt-24 sm:py-6 md:mt-36">
         <div className="flex w-max animate-marquee gap-12 whitespace-nowrap">
           {[...MARQUEE, ...MARQUEE, ...MARQUEE, ...MARQUEE].map((m, i) => (
             <span key={i} className="flex items-center gap-12 text-3xl font-medium md:text-4xl">

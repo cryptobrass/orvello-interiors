@@ -4,8 +4,8 @@ import { toast } from "sonner";
 import { Reveal } from "./Reveal";
 
 const DETAILS = [
-  { icon: MapPin, label: "Studio", value: "14 Bourdillon Road, Ikoyi, Lagos" },
-  { icon: Phone, label: "Phone", value: "+234 800 000 0000" },
+  { icon: MapPin, label: "Studio", value: "14 Bourdillon Road, Bronx, NY" },
+  { icon: Phone, label: "Phone", value: "801 555 5555" },
   { icon: Mail, label: "Email", value: "hello@aura.studio" },
   { icon: Clock, label: "Hours", value: "Mon â€“ Fri, 9am â€“ 6pm" },
 ];
@@ -30,13 +30,13 @@ export function Contact() {
   return (
     <section id="contact" className="p-3 sm:p-4">
       <div className="overflow-hidden rounded-[2rem] bg-forest-deep text-forest-foreground md:rounded-[2.5rem]">
-        <div className="mx-auto grid max-w-7xl gap-14 px-6 py-20 md:py-28 lg:grid-cols-[1fr_1.1fr] lg:gap-20">
+        <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:gap-14 sm:px-6 sm:py-20 md:py-28 lg:grid-cols-[1fr_1.1fr] lg:gap-20">
           <div>
             <Reveal>
               <p className="eyebrow text-bronze">Contact Us</p>
             </Reveal>
             <Reveal delay={100}>
-              <h2 className="mt-5 text-4xl font-bold leading-[1.08] tracking-tight md:text-5xl lg:text-6xl">
+              <h2 className="mt-5 text-3xl font-bold leading-[1.08] tracking-tight sm:text-4xl md:text-5xl lg:text-6xl">
                 Let's create your <span className="font-accent font-normal text-sand">next space.</span>
               </h2>
             </Reveal>
@@ -45,7 +45,7 @@ export function Contact() {
                 Tell us about your home or project and we'll arrange a free first consultation.
               </p>
             </Reveal>
-            <div className="mt-12 grid gap-4 sm:grid-cols-2">
+            <div className="mt-8 grid gap-3 sm:mt-12 sm:grid-cols-2 sm:gap-4">
               {DETAILS.map((d, i) => (
                 <Reveal key={d.label} delay={250 + i * 80}>
                   <div className="flex h-full items-start gap-4 rounded-2xl border border-forest-foreground/10 p-5">
@@ -63,7 +63,7 @@ export function Contact() {
           </div>
 
           <Reveal delay={150}>
-            <form onSubmit={onSubmit} className="rounded-[2rem] bg-forest/50 p-6 md:p-10">
+            <form onSubmit={onSubmit} className="rounded-[1.5rem] bg-forest/50 p-4 sm:rounded-[2rem] sm:p-6 md:p-10">
               <div className="grid gap-4 sm:grid-cols-2">
                 <input required name="name" placeholder="Full name" className={fieldClass} />
                 <input required type="email" name="email" placeholder="Email address" className={fieldClass} />

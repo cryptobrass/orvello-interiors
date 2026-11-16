@@ -1,4 +1,5 @@
 ﻿import { Instagram, Linkedin, Facebook } from "lucide-react";
+import { Link } from "@tanstack/react-router";
 import { NAV_LINKS } from "./nav-links";
 
 export function SiteFooter() {
@@ -7,9 +8,9 @@ export function SiteFooter() {
       <div className="mx-auto max-w-7xl">
         <div className="grid gap-10 border-b pb-12 md:grid-cols-[1.4fr_1fr_auto]">
           <div>
-            <a href="#home" className="text-4xl font-medium tracking-tight md:text-5xl">
+            <Link to="/" className="text-4xl font-medium tracking-tight md:text-5xl">
               Aura <span className="font-accent text-forest">Spaces</span>
-            </a>
+            </Link>
             <p className="mt-4 max-w-sm text-muted-foreground">
               Blending contemporary style with classic comfort â€” spaces that inspire and endure.
             </p>
@@ -17,9 +18,9 @@ export function SiteFooter() {
           <ul className="grid grid-cols-2 gap-3 text-sm">
             {NAV_LINKS.map((l) => (
               <li key={l.id}>
-                <a href={`#${l.id}`} className="text-muted-foreground transition-colors hover:text-foreground">
+                <Link to={l.to} className="text-muted-foreground transition-colors hover:text-foreground">
                   {l.label}
-                </a>
+                </Link>
               </li>
             ))}
           </ul>
@@ -38,7 +39,7 @@ export function SiteFooter() {
         </div>
         <div className="flex flex-col justify-between gap-3 pt-6 text-sm text-muted-foreground sm:flex-row">
           <p>Â© {new Date().getFullYear()} Aura Spaces. All rights reserved.</p>
-          <a href="#home" className="hover:text-foreground">Back to top â†‘</a>
+          <Link to="/" className="hover:text-foreground">Back to home â†‘</Link>
         </div>
       </div>
     </footer>

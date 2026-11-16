@@ -6,33 +6,33 @@ import t4 from "@/assets/team-4.jpg";
 import { Reveal } from "./Reveal";
 
 const TEAM = [
-  { img: t1, name: "Adaeze Okafor", role: "Founder & Creative Director" },
-  { img: t2, name: "Tunde Bakare", role: "Lead Architect" },
-  { img: t3, name: "Ifeoma Nwosu", role: "Project Manager" },
-  { img: t4, name: "Emeka Adeyemi", role: "Master Craftsman" },
+  { img: t1, name: "Jan Smith", role: "Founder & Creative Director" },
+  { img: t2, name: "Bill Carlton", role: "Lead Architect" },
+  { img: t3, name: "Olivia White", role: "Project Manager" },
+  { img: t4, name: "Matthew Dave", role: "Master Craftsman" },
 ];
 
 export function Team() {
   return (
-    <section id="team" className="bg-secondary py-24 md:py-36">
-      <div className="mx-auto max-w-7xl px-6">
+    <section id="team" className="bg-secondary py-16 sm:py-20 md:py-36">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <div className="mx-auto max-w-2xl text-center">
           <Reveal>
             <p className="eyebrow text-walnut">Our Team</p>
           </Reveal>
           <Reveal delay={100}>
-            <h2 className="mt-5 text-4xl font-bold leading-[1.08] tracking-tight md:text-5xl lg:text-6xl">
+            <h2 className="mt-5 text-3xl font-bold leading-[1.08] tracking-tight sm:text-4xl md:text-5xl lg:text-6xl">
               The people behind <span className="font-accent font-normal text-forest">every detail.</span>
             </h2>
           </Reveal>
           <Reveal delay={200}>
-            <p className="mt-6 text-lg text-muted-foreground">
+            <p className="mt-4 text-base text-muted-foreground sm:mt-6 sm:text-lg">
               Designers, architects and makers who listen first and sketch second.
             </p>
           </Reveal>
         </div>
 
-        <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-10 grid grid-cols-2 gap-4 sm:mt-16 sm:gap-6 lg:grid-cols-4">
           {TEAM.map((m, i) => (
             <Reveal key={m.name} delay={i * 120}>
               <article className="group">
@@ -55,7 +55,7 @@ export function Team() {
                     </a>
                   </div>
                 </div>
-                <h3 className="mt-5 text-xl font-semibold">{m.name}</h3>
+                <h3 className="mt-4 text-lg font-semibold sm:mt-5 sm:text-xl">{m.name}</h3>
                 <p className="text-sm text-muted-foreground">{m.role}</p>
               </article>
             </Reveal>

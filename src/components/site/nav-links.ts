@@ -1,9 +1,9 @@
 ﻿export const NAV_LINKS = [
-  { id: "home", label: "Home" },
-  { id: "about", label: "About Us" },
-  { id: "services", label: "Services" },
-  { id: "projects", label: "Projects" },
-  { id: "team", label: "Our Team" },
-  { id: "contact", label: "Contact Us" },
+  { id: "home", label: "Home", to: "/" },
+  { id: "about", label: "About Us", to: "/about" },
+  { id: "services", label: "Services", to: "/services" },
+  { id: "projects", label: "Projects", to: "/projects" },
+  { id: "team", label: "Our Team", to: "/team" },
+  { id: "contact", label: "Contact Us", to: "/contact" },
 ] as const;
 

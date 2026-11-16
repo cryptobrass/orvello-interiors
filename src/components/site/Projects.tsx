@@ -1,4 +1,5 @@
 ﻿import { ArrowUpRight } from "lucide-react";
+import { Link } from "@tanstack/react-router";
 import kitchenImg from "@/assets/project-kitchen.jpg";
 import bedroomImg from "@/assets/project-bedroom.jpg";
 import diningImg from "@/assets/project-dining.jpg";
@@ -7,7 +8,7 @@ import heroImg from "@/assets/hero-living.jpg";
 import { Reveal } from "./Reveal";
 
 const PROJECTS = [
-  { img: heroImg, w: 1920, h: 1088, title: "The Ikoyi Loft", tag: "Residential", year: "2026", span: "lg:col-span-2 aspect-[16/10]" },
+  { img: heroImg, w: 1920, h: 1088, title: "The Camden Loft", tag: "Residential", year: "2026", span: "lg:col-span-2 aspect-[16/10]" },
   { img: kitchenImg, w: 1024, h: 1280, title: "Walnut & Fern Kitchen", tag: "Kitchen", year: "2025", span: "aspect-[4/5] lg:aspect-auto" },
   { img: bathImg, w: 1024, h: 1280, title: "Garden Spa Suite", tag: "Bathroom", year: "2025", span: "aspect-[4/5]" },
   { img: diningImg, w: 1280, h: 1024, title: "Sage Dining Hall", tag: "Hospitality", year: "2024", span: "aspect-[4/5] lg:aspect-auto" },
@@ -16,37 +17,37 @@ const PROJECTS = [
 
 export function Projects() {
   return (
-    <section id="projects" className="py-24 md:py-36">
-      <div className="mx-auto max-w-7xl px-6">
-        <div className="grid gap-8 md:grid-cols-[1fr_auto] md:items-end">
+    <section id="projects" className="py-16 sm:py-20 md:py-36">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6">
+        <div className="grid gap-6 lg:grid-cols-[1fr_auto] lg:items-end lg:gap-8">
           <div>
             <Reveal>
               <p className="eyebrow text-walnut">Projects</p>
             </Reveal>
             <Reveal delay={100}>
-              <h2 className="mt-5 max-w-2xl text-4xl font-bold leading-[1.08] tracking-tight md:text-5xl lg:text-6xl">
+              <h2 className="mt-5 max-w-2xl text-3xl font-bold leading-[1.08] tracking-tight sm:text-4xl md:text-5xl lg:text-6xl">
                 Selected work, <span className="font-accent font-normal text-forest">thoughtfully</span> made.
               </h2>
             </Reveal>
           </div>
           <Reveal delay={200}>
-            <a
-              href="#contact"
+            <Link
+              to="/contact"
               className="group inline-flex h-14 items-center gap-4 rounded-full bg-ink pl-7 pr-2 font-semibold text-ink-foreground transition-colors hover:bg-forest"
             >
               Start your project
               <span className="grid size-10 place-items-center rounded-full bg-linen text-ink transition-transform duration-500 group-hover:rotate-45">
                 <ArrowUpRight className="size-5" />
               </span>
-            </a>
+            </Link>
           </Reveal>
         </div>
 
-        <div className="mt-16 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-10 grid gap-4 sm:mt-16 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
           {PROJECTS.map((p, i) => (
             <Reveal key={p.title} delay={(i % 3) * 120} className={p.span.includes("col-span-2") ? "sm:col-span-2" : ""}>
-              <a
-                href="#contact"
+              <Link
+                to="/contact"
                 className={`group relative block h-full overflow-hidden rounded-[2rem] shadow-soft ${p.span}`}
               >
                 <img
@@ -70,7 +71,7 @@ export function Projects() {
                     <ArrowUpRight className="size-5" />
                   </span>
                 </div>
-              </a>
+              </Link>
             </Reveal>
           ))}
         </div>

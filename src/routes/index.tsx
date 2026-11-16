@@ -1,12 +1,7 @@
 ﻿import { createFileRoute } from "@tanstack/react-router";
-import { SiteHeader } from "@/components/site/SiteHeader";
 import { Hero } from "@/components/site/Hero";
-import { About } from "@/components/site/About";
-import { Services } from "@/components/site/Services";
-import { Projects } from "@/components/site/Projects";
-import { Team } from "@/components/site/Team";
-import { Contact } from "@/components/site/Contact";
-import { SiteFooter } from "@/components/site/SiteFooter";
+import { HomeHighlights } from "@/components/site/HomeHighlights";
+import { PaintingTransformations } from "@/components/site/PaintingTransformations";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -32,18 +27,10 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   return (
-    <div className="min-h-screen bg-background">
-      <SiteHeader />
-      <main>
-        <Hero />
-        <About />
-        <Services />
-        <Projects />
-        <Team />
-        <Contact />
-      </main>
-      <SiteFooter />
-    </div>
+    <main>
+      <Hero />
+      <PaintingTransformations />
+      <HomeHighlights />
+    </main>
   );
 }
-

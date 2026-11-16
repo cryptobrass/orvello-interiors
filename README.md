@@ -1,17 +1,43 @@
-﻿# Orvello Interiors
+﻿# WELCOME TO YOUR WEBSITE TEMPLATE!
 
-Orvello Interiors is a single-page interior design website created and developed by UncleT Media.
+Thank you for downloading this template from **Uncle T Media**.
 
-## Development
+Your website template is ready for customization!
 
-You need Node.js and npm to work on this project.
+## WHAT NEXT?
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm install
-npm run dev
-```
+To get your website running:
 
-Use `npm run build` to create a production build and `npm test` to run the test suite.
+1. Extract the ZIP file.
+2. Open the extracted project folder in Visual Studio Code.
+3. Open the terminal inside VS Code.
+4. Run `npm install`.
+5. Run `npm run dev`.
+6. Open the local address displayed in your terminal to view your website.
 
+For additional setup instructions, open the README.md file included in this folder.
+
+## NEED HELP CUSTOMIZING YOUR WEBSITE?
+
+Don't want to deal with the technical work?
+
+**LET UNCLE T MEDIA DO IT FOR YOU!**
+
+We can help you:
+- Replace the demo content with your business information.
+- Add your logo, images and branding.
+- Change colours, fonts and website sections.
+- Add or modify pages and features.
+- Prepare your website for deployment.
+
+**You Choose. We Create. Everyone Grows.**
+
+Contact us for customization:
+
+**Website:** https://www.uncletmedia.com
+
+**Email:** info@uncletmedia.com
+
+**Telegram:** @uncletmedia747
+
+*Your website. Your identity. Professionally customized.*
