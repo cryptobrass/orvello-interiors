@@ -1,4 +1,4 @@
-import { useState, type FormEvent } from "react";
+﻿import { useState, type FormEvent } from "react";
 import { MapPin, Phone, Mail, Clock, ArrowUpRight } from "lucide-react";
 import { toast } from "sonner";
 import { Reveal } from "./Reveal";
@@ -7,7 +7,7 @@ const DETAILS = [
   { icon: MapPin, label: "Studio", value: "14 Bourdillon Road, Ikoyi, Lagos" },
   { icon: Phone, label: "Phone", value: "+234 800 000 0000" },
   { icon: Mail, label: "Email", value: "hello@aura.studio" },
-  { icon: Clock, label: "Hours", value: "Mon – Fri, 9am – 6pm" },
+  { icon: Clock, label: "Hours", value: "Mon â€“ Fri, 9am â€“ 6pm" },
 ];
 
 const fieldClass =
@@ -82,7 +82,7 @@ export function Contact() {
                 required
                 name="message"
                 rows={5}
-                placeholder="Tell us about your space…"
+                placeholder="Tell us about your spaceâ€¦"
                 className={`${fieldClass} mt-4 resize-none`}
               />
               <button
@@ -90,7 +90,7 @@ export function Contact() {
                 disabled={sending}
                 className="group mt-6 inline-flex h-14 w-full items-center justify-between gap-4 rounded-full bg-linen pl-7 pr-2 text-base font-semibold text-ink transition-colors hover:bg-sand disabled:opacity-70 sm:w-auto"
               >
-                {sending ? "Sending…" : "Send Message"}
+                {sending ? "Sendingâ€¦" : "Send Message"}
                 <span className="grid size-10 place-items-center rounded-full bg-ink text-ink-foreground transition-transform duration-500 group-hover:rotate-45">
                   <ArrowUpRight className="size-5" />
                 </span>
@@ -102,3 +102,4 @@ export function Contact() {
     </section>
   );
 }
+

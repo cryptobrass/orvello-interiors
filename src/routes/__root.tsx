@@ -1,4 +1,4 @@
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+﻿import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import {
   Outlet,
   Link,
@@ -8,11 +8,10 @@ import {
   Scripts,
   type ErrorComponentProps,
 } from "@tanstack/react-router";
-import { useEffect, type ReactNode } from "react";
+import type { ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { Toaster } from "@/components/ui/sonner";
-import { reportLovableError } from "../lib/lovable-error-reporting";
 
 function NotFoundComponent() {
   return (
@@ -39,9 +38,6 @@ function NotFoundComponent() {
 function ErrorComponent({ error, reset }: ErrorComponentProps) {
   console.error(error);
   const router = useRouter();
-  useEffect(() => {
-    reportLovableError(error, { boundary: "tanstack_root_error_component" });
-  }, [error]);
 
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
@@ -82,13 +78,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Aura Spaces — Interior Design & Architecture Studio" },
+      { title: "Aura Spaces â€” Interior Design & Architecture Studio" },
       {
         name: "description",
         content: "Aura Spaces designs warm, timeless interiors that blend contemporary style with classic comfort.",
       },
       { name: "author", content: "Aura Spaces" },
-      { property: "og:title", content: "Aura Spaces — Interior Design & Architecture Studio" },
+      { property: "og:title", content: "Aura Spaces â€” Interior Design & Architecture Studio" },
       {
         property: "og:description",
         content: "Aura Spaces designs warm, timeless interiors that blend contemporary style with classic comfort.",
@@ -141,3 +137,4 @@ function RootComponent() {
     </QueryClientProvider>
   );
 }
+

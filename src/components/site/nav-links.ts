@@ -1,4 +1,4 @@
-export const NAV_LINKS = [
+﻿export const NAV_LINKS = [
   { id: "home", label: "Home" },
   { id: "about", label: "About Us" },
   { id: "services", label: "Services" },
@@ -6,3 +6,4 @@ export const NAV_LINKS = [
   { id: "team", label: "Our Team" },
   { id: "contact", label: "Contact Us" },
 ] as const;
+

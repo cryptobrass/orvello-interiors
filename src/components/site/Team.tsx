@@ -1,4 +1,4 @@
-import { Instagram, Linkedin } from "lucide-react";
+﻿import { Instagram, Linkedin } from "lucide-react";
 import t1 from "@/assets/team-1.jpg";
 import t2 from "@/assets/team-2.jpg";
 import t3 from "@/assets/team-3.jpg";
@@ -65,3 +65,4 @@ export function Team() {
     </section>
   );
 }
+

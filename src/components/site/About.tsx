@@ -1,4 +1,4 @@
-import aboutImg from "@/assets/about-studio.jpg";
+﻿import aboutImg from "@/assets/about-studio.jpg";
 import bedroomImg from "@/assets/project-bedroom.jpg";
 import { Reveal } from "./Reveal";
 
@@ -60,7 +60,7 @@ export function About() {
           <Reveal delay={200}>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground">
               Aura Spaces is a studio of interior designers, architects and makers. We pair honest
-              materials — walnut, stone, linen and brass — with careful planning to create homes and
+              materials â€” walnut, stone, linen and brass â€” with careful planning to create homes and
               workplaces that age beautifully.
             </p>
           </Reveal>
@@ -90,3 +90,4 @@ export function About() {
     </section>
   );
 }
+

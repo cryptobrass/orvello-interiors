@@ -1,4 +1,4 @@
-import { Instagram, Linkedin, Facebook } from "lucide-react";
+﻿import { Instagram, Linkedin, Facebook } from "lucide-react";
 import { NAV_LINKS } from "./nav-links";
 
 export function SiteFooter() {
@@ -11,7 +11,7 @@ export function SiteFooter() {
               Aura <span className="font-accent text-forest">Spaces</span>
             </a>
             <p className="mt-4 max-w-sm text-muted-foreground">
-              Blending contemporary style with classic comfort — spaces that inspire and endure.
+              Blending contemporary style with classic comfort â€” spaces that inspire and endure.
             </p>
           </div>
           <ul className="grid grid-cols-2 gap-3 text-sm">
@@ -37,10 +37,11 @@ export function SiteFooter() {
           </div>
         </div>
         <div className="flex flex-col justify-between gap-3 pt-6 text-sm text-muted-foreground sm:flex-row">
-          <p>© {new Date().getFullYear()} Aura Spaces. All rights reserved.</p>
-          <a href="#home" className="hover:text-foreground">Back to top ↑</a>
+          <p>Â© {new Date().getFullYear()} Aura Spaces. All rights reserved.</p>
+          <a href="#home" className="hover:text-foreground">Back to top â†‘</a>
         </div>
       </div>
     </footer>
   );
 }
+

@@ -1,4 +1,4 @@
-import { ArrowUpRight, ArrowDown } from "lucide-react";
+﻿import { ArrowUpRight, ArrowDown } from "lucide-react";
 import heroImg from "@/assets/hero-living.jpg";
 import { Reveal } from "./Reveal";
 
@@ -75,3 +75,4 @@ export function Hero() {
     </section>
   );
 }
+

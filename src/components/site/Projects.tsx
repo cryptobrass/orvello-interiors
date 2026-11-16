@@ -1,4 +1,4 @@
-import { ArrowUpRight } from "lucide-react";
+﻿import { ArrowUpRight } from "lucide-react";
 import kitchenImg from "@/assets/project-kitchen.jpg";
 import bedroomImg from "@/assets/project-bedroom.jpg";
 import diningImg from "@/assets/project-dining.jpg";
@@ -51,7 +51,7 @@ export function Projects() {
               >
                 <img
                   src={p.img}
-                  alt={`${p.title} — ${p.tag} interior by Aura Spaces`}
+                  alt={`${p.title} â€” ${p.tag} interior by Aura Spaces`}
                   width={p.w}
                   height={p.h}
                   loading="lazy"
@@ -78,3 +78,4 @@ export function Projects() {
     </section>
   );
 }
+

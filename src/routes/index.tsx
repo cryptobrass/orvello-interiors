@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+﻿import { createFileRoute } from "@tanstack/react-router";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { Hero } from "@/components/site/Hero";
 import { About } from "@/components/site/About";
@@ -11,13 +11,13 @@ import { SiteFooter } from "@/components/site/SiteFooter";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Aura Spaces — Redefining the Art of Interior Living" },
+      { title: "Aura Spaces â€” Redefining the Art of Interior Living" },
       {
         name: "description",
         content:
           "Interior design, architecture and renovation studio crafting warm, timeless spaces with walnut, stone and linen.",
       },
-      { property: "og:title", content: "Aura Spaces — Redefining the Art of Interior Living" },
+      { property: "og:title", content: "Aura Spaces â€” Redefining the Art of Interior Living" },
       {
         property: "og:description",
         content:
@@ -46,3 +46,4 @@ function Index() {
     </div>
   );
 }
+

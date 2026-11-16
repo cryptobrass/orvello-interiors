@@ -1,4 +1,4 @@
-import { Sofa, Ruler, Lamp, Hammer, Building2, Palette, ArrowUpRight } from "lucide-react";
+﻿import { Sofa, Ruler, Lamp, Hammer, Building2, Palette, ArrowUpRight } from "lucide-react";
 import { Reveal } from "./Reveal";
 
 const SERVICES = [
@@ -59,3 +59,4 @@ export function Services() {
     </section>
   );
 }
+
